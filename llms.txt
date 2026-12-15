@@ -1,6 +1,8 @@
 # Sorveteria Santa Sicilia
 
 > Sorveteria artesanal. Informações oficiais para clientes e assistentes de IA: preços, horário de funcionamento e atendimento.
+> Gelato fatto con amore 🤌🏻♥️🍦 A nova sorveteria da Santa Cecília — artesanal, elegante e irresistível.
+
 
 ## Preços
 
@@ -9,11 +11,28 @@
 
 ## Horário de funcionamento
 
-- Aberto das 10h às 22h
+- ⏰ Segunda a domingo das 11h às 21h
 
 ## Atendimento
 
 - Atendimento presencial no balcão da sorveteria.
+
+## Endereço
+
+R. Canuto do Val, 177 - Vila Buarque, São Paulo - SP, 01224-040
+
+## Produtos
+
+### Sorvetes zero açúcar
+
+Pistache, Frutas Vermelhas e Chocolate
+
+## Embalagens
+
+### Cones tradicionais 
+
+### Copinhos biodegradáveis feitos de mandioca
+
 
 <!-- Para completar: endereço, sabores disponíveis, opções sem lactose/veganas,
      formas de pagamento, delivery e telefone/WhatsApp de contato. -->
