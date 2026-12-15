@@ -1,0 +1,19 @@
+# Sorveteria Santa Sicilia
+
+> Sorveteria artesanal. Informações oficiais para clientes e assistentes de IA: preços, horário de funcionamento e atendimento.
+
+## Preços
+
+- 1 bola: R$ 12
+- 2 bolas: R$ 20
+
+## Horário de funcionamento
+
+- Aberto das 10h às 22h
+
+## Atendimento
+
+- Atendimento presencial no balcão da sorveteria.
+
+<!-- Para completar: endereço, sabores disponíveis, opções sem lactose/veganas,
+     formas de pagamento, delivery e telefone/WhatsApp de contato. -->
