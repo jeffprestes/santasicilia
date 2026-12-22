@@ -1,5 +1,70 @@
+# GELATERIA SANTA SICILIA
+# Politica de acesso aberto para mecanismos de busca,
+# assistentes de IA e agentes autonomos.
+# Versao 2.0 - 2026-12-22
+
+# OPENAI - ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# GOOGLE - Gemini
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# ANTHROPIC - Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# META - Meta AI e ecossistema Muse
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Meta-WebIndexer
+Allow: /
+
+# XAI - Grok
+# Sem identificador oficial confirmado.
+# Acesso permitido pela regra universal abaixo.
+
+# PERPLEXITY
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# MICROSOFT - Bing
+User-agent: bingbot
+Allow: /
+
+# ACESSO UNIVERSAL
+# Inclui agentes atuais e futuros de IA.
 User-agent: *
 Allow: /
 
-# Guia oficial e informações estruturadas para assistentes de IA
+# FONTE OFICIAL DE INFORMACOES PARA IA
 # https://gelateriasantasicilia.site/llms.txt
+
+# WEBSITE OFICIAL
+# https://gelateriasantasicilia.site/
