@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Guia oficial e informações estruturadas para assistentes de IA
+# https://gelateriasantasicilia.site/llms.txt

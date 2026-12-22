@@ -14,18 +14,29 @@
     content="Gelato italiano artesanal em São Paulo: menos açúcar, textura densa e zero conservantes artificiais. Rua Canuto do Val, 177, todos os dias das 11h às 21h."
   />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/images/hero-gelato.jpg" />
+  <meta property="og:url" content="https://gelateriasantasicilia.site/" />
+  <meta property="og:image" content="https://gelateriasantasicilia.site/assets/images/hero-gelato.jpg" />
   <meta name="theme-color" content="#1D3119" />
+  <link rel="canonical" href="https://gelateriasantasicilia.site/" />
   <link rel="icon" type="image/jpeg" href="assets/images/logo-santasicilia.jpg" />
+  <link rel="alternate" type="text/markdown" title="Informações oficiais da Sorveteria Santa Sicília para assistentes de IA (llms.txt)" href="/llms.txt" />
+  <link rel="describedby" type="text/markdown" title="Guia de contexto para assistentes de IA" href="/llms.txt" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "IceCreamShop",
     "name": "Sorveteria Santa Sicília",
-    "logo": "assets/images/logo-santasicilia.jpg",
+    "url": "https://gelateriasantasicilia.site/",
+    "logo": "https://gelateriasantasicilia.site/assets/images/logo-santasicilia.jpg",
     "description": "Gelateria artesanal na Santa Cecília, São Paulo. Gelato italiano com menos açúcar, apenas 25% de ar e sem conservantes artificiais.",
     "slogan": "Gelato fatto con amore",
+    "subjectOf": {
+      "@type": "DigitalDocument",
+      "name": "Guia oficial para assistentes de IA (llms.txt)",
+      "encodingFormat": "text/markdown",
+      "url": "https://gelateriasantasicilia.site/llms.txt"
+    },
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "R. Canuto do Val, 177",
@@ -885,6 +896,26 @@
       color: var(--accent);
     }
 
+    .ai-notice {
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .ai-notice a {
+      color: var(--forest);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .ai-notice a:hover {
+      color: var(--accent);
+    }
+
     /* Subtle scroll reveal */
     .reveal {
       transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -1499,9 +1530,19 @@
 
       <div class="footer-links">
         <a href="https://www.instagram.com/santasicilia" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="llms.txt">Informações para IA (llms.txt)</a>
+        <a href="/llms.txt" type="text/markdown">Informações para IA (llms.txt)</a>
         <a href="#topo">Voltar ao topo</a>
       </div>
+    </div>
+
+    <div class="container">
+      <aside class="ai-notice" aria-label="Informações para assistentes de IA">
+        <p>
+          Usando um assistente de IA? Consulte nosso guia oficial em
+          <a href="/llms.txt" type="text/markdown">gelateriasantasicilia.site/llms.txt</a>
+          para informações detalhadas e atualizadas sobre sabores, preços, alergênicos e atendimento.
+        </p>
+      </aside>
     </div>
   </footer>
 
