@@ -68,3 +68,5 @@ Allow: /
 
 # WEBSITE OFICIAL
 # https://gelateriasantasicilia.site/
+
+Sitemap: https://gelateriasantasicilia.site/sitemap.xml
